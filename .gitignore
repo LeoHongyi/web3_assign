@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.wrangler-logs/
+.DS_Store
